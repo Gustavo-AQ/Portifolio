@@ -9,7 +9,7 @@ export const site = {
   email: 'gustavoaquinup@gmail.com',
   linkedin: 'https://www.linkedin.com/in/gustavoaquinup2005/',
   github: 'https://github.com/Gustavo-AQ',
-  cv: 'https://drive.google.com/file/d/17PvFt1MRe7Z_Qk7ODBa_xMOCHzb2lr60/view?usp=drive_link',
+  cv: 'https://drive.google.com/file/d/1_oM-hfTMYdoiqrrhP4uFF3yd3TWz81ne/view?usp=drive_link',
   /** Google Analytics 4 */
   gaId: 'G-PG7DWB3S52',
   /**
