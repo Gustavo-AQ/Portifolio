@@ -24,12 +24,12 @@ export const site = {
 export const about: { paragraphs: L<string[]>; facts: { key: 'degree' | 'city' | 'email' | 'born'; value: L }[] } = {
   paragraphs: {
     pt: [
-      'Estudante de Engenharia da Computação (10º semestre, conclusão prevista para o final de 2026) com experiência prática em Legal Tech, automação de processos e Inteligência Artificial.',
+      'Formado em Engenharia da Computação, com experiência prática em Legal Tech, automação de processos e Inteligência Artificial.',
       'Como Estagiário de Análise de Sistemas na Caique Castro Advocacia, desenvolvi sistemas em produção com Python, FastAPI e OpenAI, incluindo uma plataforma desktop com 6 módulos ativos usada diariamente pelo escritório e um módulo de IA que reduziu em cerca de 70% o tempo de elaboração de petições iniciais, gerando de 50 a 100 documentos por ciclo.',
       'Hoje construo produtos próprios com React, Python, n8n e Docker, hospedados no meu servidor ARM com Coolify.',
     ],
     en: [
-      'Computer Engineering student (10th semester, graduating at the end of 2026) with hands-on experience in Legal Tech, process automation and Artificial Intelligence.',
+      'Degree in Computer Engineering with hands-on experience in Legal Tech, process automation and Artificial Intelligence.',
       'As a Systems Analyst Intern at Caique Castro Advocacia, I built production systems with Python, FastAPI and OpenAI, including a desktop platform with 6 active modules used daily by the firm and an AI module that cut the time to draft initial legal petitions by about 70%, generating 50 to 100 documents per cycle.',
       'Today I build my own products with React, Python, n8n and Docker, hosted on my ARM server with Coolify.',
     ],
@@ -175,8 +175,8 @@ export const education: Education[] = [
     institution: 'Universidade Anhanguera',
     logo: 'anhanguera',
     degree: { pt: 'Bacharelado em Engenharia da Computação', en: "Bachelor's in Computer Engineering" },
-    period: { pt: 'Jan 2022 – Previsão 2026', en: 'Jan 2022 – Expected 2026' },
-    note: { pt: '10º semestre', en: '10th semester' },
+    period: { pt: 'Jan 2022 – Dezembro 2026', en: 'Jan 2022 – December 2026' },
+    /** note: { pt: '10º semestre', en: '10th semester' }, */
     courses: {
       pt: ['Banco de Dados Distribuídos', 'Computação em Nuvem', 'Fundamentos de Algoritmos', 'Hardware e IoT', 'Segurança da Informação'],
       en: ['Distributed Databases', 'Cloud Computing', 'Algorithm Fundamentals', 'Hardware & IoT', 'Information Security'],
