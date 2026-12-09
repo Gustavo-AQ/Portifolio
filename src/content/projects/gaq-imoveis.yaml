@@ -82,7 +82,7 @@ screenshots:
   - src: ../../assets/projects/gaq-imoveis/1.png
     alt: { pt: Lista de imóveis com votos e filtros, en: Listing grid with votes and filters }
   - src: ../../assets/projects/gaq-imoveis/2.png
-    alt: { pt: Dashboard com chegada de anúncios e faixas de preço, en: Dashboard with new listings per week and price ranges }
+    alt: { pt: Dashboard completo com anúncios por semana, preços por bairro e votos, en: Full dashboard with new listings per week, prices by neighborhood and votes }
   - src: ../../assets/projects/gaq-imoveis/3.png
     alt: { pt: Quadro de visitas por etapa, en: Visit board by stage }
   - src: ../../assets/projects/gaq-imoveis/4.png
@@ -90,4 +90,4 @@ screenshots:
   - src: ../../assets/projects/gaq-imoveis/5.png
     alt: { pt: Possíveis anúncios duplicados entre portais, en: Possible duplicate listings across portals }
   - src: ../../assets/projects/gaq-imoveis/6.png
-    alt: { pt: Detalhe do imóvel com custos, votos e acompanhamento, en: Listing details with costs, votes and tracking }
+    alt: { pt: Detalhe do imóvel com custos, votos e observações da família, en: Listing details with costs, votes and family comments }
