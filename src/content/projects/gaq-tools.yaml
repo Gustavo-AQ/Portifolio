@@ -48,3 +48,9 @@ links:
 screenshots:
   - src: ../../assets/projects/gaq-tools/1.png
     alt: { pt: Tela inicial com as ferramentas disponíveis, en: Home screen with the available tools }
+  - src: ../../assets/projects/gaq-tools/2.png
+    alt: { pt: Calculadora de salário líquido, en: Net salary calculator }
+  - src: ../../assets/projects/gaq-tools/3.png
+    alt: { pt: Conversor de fusos horários, en: Time zone converter }
+  - src: ../../assets/projects/gaq-tools/4.png
+    alt: { pt: Formatador de JSON, en: JSON formatter }

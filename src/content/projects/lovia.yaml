@@ -119,3 +119,5 @@ screenshots:
     alt: { pt: Página inicial do Lovia, en: Lovia home page }
   - src: ../../assets/projects/lovia/2.png
     alt: { pt: Recursos da página do casal, en: Features of the couple page }
+  - src: ../../assets/projects/lovia/3.png
+    alt: { pt: Como funciona e planos, en: How it works and plans }

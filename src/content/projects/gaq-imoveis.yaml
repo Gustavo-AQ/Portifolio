@@ -85,3 +85,9 @@ screenshots:
     alt: { pt: Dashboard com chegada de anúncios e faixas de preço, en: Dashboard with new listings per week and price ranges }
   - src: ../../assets/projects/gaq-imoveis/3.png
     alt: { pt: Quadro de visitas por etapa, en: Visit board by stage }
+  - src: ../../assets/projects/gaq-imoveis/4.png
+    alt: { pt: Administração de pessoas e convites, en: People and invite admin }
+  - src: ../../assets/projects/gaq-imoveis/5.png
+    alt: { pt: Possíveis anúncios duplicados entre portais, en: Possible duplicate listings across portals }
+  - src: ../../assets/projects/gaq-imoveis/6.png
+    alt: { pt: Detalhe do imóvel com custos, votos e acompanhamento, en: Listing details with costs, votes and tracking }
