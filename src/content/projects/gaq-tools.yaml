@@ -45,3 +45,6 @@ hue: 275
 stack: [React, TypeScript, Vite, React Router, Node.js, Temporal API (polyfill), Exchange Rate API]
 links:
   repo: https://github.com/Gustavo-AQ/gaq-tools
+screenshots:
+  - src: ../../assets/projects/gaq-tools/1.png
+    alt: { pt: Tela inicial com as ferramentas disponíveis, en: Home screen with the available tools }
