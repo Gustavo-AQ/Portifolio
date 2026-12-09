@@ -93,3 +93,10 @@ stack: [React 19, TypeScript, Vite, Python, FastAPI, SQLAlchemy, PostgreSQL 18, 
 links:
   repo: https://github.com/Gustavo-AQ/GAQ-Jobs-Web
   demo: https://jobs.gaqtech.dev/
+screenshots:
+  - src: ../../assets/projects/gaq-jobs-web/1.png
+    alt: { pt: Lista de vagas com filtros e detalhes da vaga, en: Job list with filters and job details }
+  - src: ../../assets/projects/gaq-jobs-web/2.png
+    alt: { pt: Painel de oportunidades para avaliar, en: Opportunities waiting for review }
+  - src: ../../assets/projects/gaq-jobs-web/3.png
+    alt: { pt: Candidaturas acompanhadas com detalhes da vaga, en: Tracked applications with job details }

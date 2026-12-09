@@ -1,0 +1,93 @@
+title:
+  pt: GAQ Imóveis
+  en: GAQ Imóveis
+summary:
+  pt: Sistema para a família escolher um imóvel para alugar. Um assistente de IA coleta anúncios de vários portais e grava tudo no PostgreSQL via n8n e MCP, e o site junta votos, mapa, visitas e alertas de novas ofertas.
+  en: System that helps the family choose a place to rent. An AI assistant collects listings from several real estate portals and saves them to PostgreSQL through n8n and MCP, and the website brings together votes, a map, visits and alerts for new listings.
+problem:
+  pt: Procurar aluguel em vários portais gera abas abertas, anúncios repetidos do mesmo imóvel e conversas soltas sobre o que cada pessoa achou. O GAQ Imóveis centraliza a coleta, reconhece o mesmo imóvel anunciado em sites diferentes e deixa cada pessoa votar, comparar e acompanhar as visitas em um só lugar.
+  en: Looking for a rental across several portals means many open tabs, repeated listings of the same property and scattered conversations about what each person thought. GAQ Imóveis centralizes collection, recognizes the same property listed on different sites and lets each person vote, compare and track visits in one place.
+features:
+  pt:
+    - "Servidor MCP no n8n com 9 ferramentas (salvar_imovel, existe_imovel, buscar_imoveis, atualizar_status, marcar_clone, marcar_sumidos, registrar_busca, resumo e descrever_banco) que acessam o banco só por funções PostgreSQL específicas."
+    - Coleta de anúncios de portais como QuintoAndar, ZAP, VivaReal, OLX, Imovelweb, Chaves na Mão e Loft.
+    - Detecção de duplicatas por impressão digital (endereço normalizado, número, tipo, área e aluguel), com sugestões por similaridade de texto para confirmação humana.
+    - Voto por pessoa, a favor com 1 a 5 estrelas ou contra, e ranking em que os votos decidem e as estrelas desempatam.
+    - Descarte automático de anúncios rejeitados após 14 dias, sem apagar nada, com restauração pelo administrador.
+    - Histórico de preço com selo de queda nos últimos 30 dias e comparação de até 4 imóveis lado a lado.
+    - Mapa com pinos por voto, raio a partir de um ponto e lugares de referência de cada pessoa.
+    - Funil de visitas com quadro por etapa, agenda, contato e checklist da visita.
+    - Buscas salvas com alertas imediatos, diários ou semanais por e-mail e Telegram.
+    - Dashboard com chegada de anúncios por semana, faixas de preço, preço por bairro, votos, funil e quedas de preço.
+    - Painel de administração com convites, descartados, anúncios fora do ar, duplicatas e buscas do assistente.
+    - Login com Argon2id, sessões em cookies protegidos, CSRF, validação de origem, bloqueio após 8 tentativas em 15 minutos e cadastro só por convite.
+  en:
+    - "MCP server in n8n with 9 tools (salvar_imovel, existe_imovel, buscar_imoveis, atualizar_status, marcar_clone, marcar_sumidos, registrar_busca, resumo and descrever_banco) that reach the database only through specific PostgreSQL functions."
+    - Collects listings from portals such as QuintoAndar, ZAP, VivaReal, OLX, Imovelweb, Chaves na Mão and Loft.
+    - Duplicate detection by fingerprint (normalized address, number, type, area and rent), with text similarity suggestions for human confirmation.
+    - Per-person voting, in favor with 1 to 5 stars or against, and a ranking where votes decide and stars break ties.
+    - Automatic hiding of rejected listings after 14 days, without deleting anything, with restore by the administrator.
+    - Price history with a price drop badge for the last 30 days and side by side comparison of up to 4 properties.
+    - Map with pins by vote, radius from a point and each person's reference places.
+    - Visit funnel with a board by stage, calendar, contact and visit checklist.
+    - Saved searches with instant, daily or weekly alerts by email and Telegram.
+    - Dashboard with listings arriving per week, price ranges, price by neighborhood, votes, funnel and price drops.
+    - Admin panel with invites, hidden listings, listings gone offline, duplicates and the assistant's searches.
+    - Login with Argon2id, sessions in protected cookies, CSRF, origin validation, lockout after 8 attempts in 15 minutes and invite-only sign-up.
+sections:
+  - title:
+      pt: Automações no n8n
+      en: n8n automations
+    items:
+      pt:
+        - "Todo dia: aplica as regras de descarte e marca como inativos os anúncios sem revisão há mais de 10 dias."
+        - "A cada hora: geocodifica endereços pendentes pelo Nominatim (OpenStreetMap), respeitando 1 pedido por segundo e tentando pelo bairro quando a rua não é encontrada."
+        - "A cada 30 minutos: envia os alertas das buscas salvas por e-mail e Telegram e só marca como enviado o que deu certo."
+      en:
+        - "Daily: applies the hiding rules and marks listings not reviewed for more than 10 days as inactive."
+        - "Hourly: geocodes pending addresses through Nominatim (OpenStreetMap), keeping to 1 request per second and falling back to the neighborhood when the street isn't found."
+        - "Every 30 minutes: sends saved search alerts by email and Telegram and only marks as sent what succeeded."
+  - title:
+      pt: Arquitetura e infraestrutura
+      en: Architecture and infrastructure
+    items:
+      pt:
+        - "Frontend em React 19, TypeScript e Vite, servido por Nginx, com mapa em MapLibre GL e estilo gratuito do OpenFreeMap carregado só quando a aba abre."
+        - "API em FastAPI com SQLAlchemy e psycopg 3, escrita sobre views e funções do banco, sem ORM de modelos."
+        - "PostgreSQL 18 (schema imoveis) com papéis separados para o assistente e para o site, funções SECURITY DEFINER, gatilhos de auditoria e pg_trgm."
+        - "Deploy com Docker Compose no Coolify, no mesmo servidor e banco do GAQ Jobs."
+        - "CI no GitHub Actions com instalação nova e atualização do banco, testes da API, build do frontend e das imagens."
+      en:
+        - "Frontend in React 19, TypeScript and Vite, served by Nginx, with a MapLibre GL map and the free OpenFreeMap style loaded only when the tab opens."
+        - "API in FastAPI with SQLAlchemy and psycopg 3, written on top of database views and functions, with no model ORM."
+        - "PostgreSQL 18 (imoveis schema) with separate roles for the assistant and the website, SECURITY DEFINER functions, audit triggers and pg_trgm."
+        - "Deployed with Docker Compose on Coolify, on the same server and database as GAQ Jobs."
+        - "CI on GitHub Actions with fresh install and upgrade of the database, API tests, frontend build and image builds."
+results:
+  pt:
+    - Em produção em imovel.gaqtech.dev, com acesso só por convite.
+  en:
+    - In production at imovel.gaqtech.dev, with invite-only access.
+category: app
+status: production
+featured: true
+private: true
+order: 0.6
+icon: bx-building-house
+hue: 160
+stack: [React 19, TypeScript, Vite, MapLibre GL, Python, FastAPI, SQLAlchemy, PostgreSQL 18, pg_trgm, Argon2id, n8n, MCP, Grok, Nominatim, Telegram, Docker Compose, Coolify, Nginx, GitHub Actions, pytest]
+links:
+  demo: https://imovel.gaqtech.dev/
+screenshots:
+  - src: ../../assets/projects/gaq-imoveis/1.png
+    alt: { pt: Lista de imóveis com votos e filtros, en: Listing grid with votes and filters }
+  - src: ../../assets/projects/gaq-imoveis/2.png
+    alt: { pt: Dashboard completo com anúncios por semana, preços por bairro e votos, en: Full dashboard with new listings per week, prices by neighborhood and votes }
+  - src: ../../assets/projects/gaq-imoveis/3.png
+    alt: { pt: Quadro de visitas por etapa, en: Visit board by stage }
+  - src: ../../assets/projects/gaq-imoveis/4.png
+    alt: { pt: Administração de pessoas e convites, en: People and invite admin }
+  - src: ../../assets/projects/gaq-imoveis/5.png
+    alt: { pt: Possíveis anúncios duplicados entre portais, en: Possible duplicate listings across portals }
+  - src: ../../assets/projects/gaq-imoveis/6.png
+    alt: { pt: Detalhe do imóvel com custos, votos e observações da família, en: Listing details with costs, votes and family comments }
