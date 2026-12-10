@@ -49,3 +49,10 @@ stack: [JavaScript, HTML5, CSS3, Chrome Extension API, Manifest V3, Chrome Stora
 links:
   repo: https://github.com/Gustavo-AQ/tab_manager_lite
   store: https://chromewebstore.google.com/detail/tab-manager-lite/cbfkhjmkbahkhfdmjpadfiohiineagbc
+screenshots:
+  - src: ../../assets/projects/tab-manager-lite/1.png
+    alt: { pt: Popup com as abas listadas por janela, en: Popup with tabs listed by window }
+  - src: ../../assets/projects/tab-manager-lite/2.png
+    alt: { pt: Seleção múltipla com ações em lote, en: Multi-select with bulk actions }
+  - src: ../../assets/projects/tab-manager-lite/3.png
+    alt: { pt: Página de opções da extensão, en: Extension options page }
