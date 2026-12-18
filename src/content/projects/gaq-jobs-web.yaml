@@ -102,3 +102,5 @@ screenshots:
     alt: { pt: Vagas para avaliar com o que falta no perfil, en: Jobs to review with what the profile is missing }
   - src: ../../assets/projects/gaq-jobs-web/3.png
     alt: { pt: Candidaturas acompanhadas por status do processo, en: Applications tracked by process status }
+  - src: ../../assets/projects/gaq-jobs-web/4.png
+    alt: { pt: Detalhes completos da vaga com acompanhamento e histórico, en: Full job details with tracking and history }
