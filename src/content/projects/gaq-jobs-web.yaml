@@ -13,7 +13,8 @@ features:
     - Pré-filtro com regras eliminatórias editáveis (nível sênior, idioma obrigatório, horário noturno, local presencial fora da UF, piso salarial e duplicatas) e nota de 0 a 100 por habilidades, área, nível e modelo de trabalho.
     - Assistente de IA que lê as vagas aprovadas e também posts de recrutadores no LinkedIn, Padrinho e Robô de Vagas, dá a nota de aderência e escolhe as 5 melhores da semana.
     - Servidor MCP no n8n com 4 ferramentas (salvar_vaga, consultar_vagas, atualizar_status_vaga e descrever_banco) que acessam o banco só por funções PostgreSQL específicas.
-    - Painel web com filtros por modalidade, contrato, aderência e data de coleta, além de busca, ordenação e paginação.
+    - Painel web com seções Todas, Avaliar e Candidaturas, resumo das vagas por status e filtros por status, modalidade, contrato, anúncio, data de coleta e aderência, além de busca, ordenação e paginação.
+    - Detalhe de cada vaga com ações rápidas (me inscrevi, interesse, descartar e expirada), habilidades pedidas e o que falta no seu perfil para a vaga.
     - Acompanhamento de candidaturas, entrevistas, testes, ofertas e resultados, com observações pessoais.
     - Três famílias de status auditáveis (notificação, candidatura e disponibilidade), com histórico de cada mudança.
     - Login próprio com Argon2id, sessões em cookies protegidos, validação de origem, CSRF e perfis de administrador e somente leitura.
@@ -23,7 +24,8 @@ features:
     - Pre-filter with editable knockout rules (senior level, required language, night shift, on-site outside the state, salary floor and duplicates) and a 0 to 100 score based on skills, area, level and work model.
     - AI assistant that reads the approved jobs as well as recruiter posts on LinkedIn, Padrinho and Robô de Vagas, assigns a fit score and picks the top 5 of the week.
     - MCP server in n8n with 4 tools (salvar_vaga, consultar_vagas, atualizar_status_vaga and descrever_banco) that reach the database only through specific PostgreSQL functions.
-    - Web dashboard with filters by work model, contract, fit score and collection date, plus search, sorting and pagination.
+    - Web dashboard with All, Review and Applications sections, a summary of jobs by status and filters by status, work model, contract, posting, collection date and fit score, plus search, sorting and pagination.
+    - Job detail with quick actions (applied, interested, discard and expired), required skills and what your profile is missing for the job.
     - Tracking of applications, interviews, tests, offers and results, with personal notes.
     - Three auditable status families (notification, application and availability), with a history of every change.
     - Own login with Argon2id, sessions in protected cookies, origin validation, CSRF and admin and read-only roles.
@@ -95,8 +97,10 @@ links:
   demo: https://jobs.gaqtech.dev/
 screenshots:
   - src: ../../assets/projects/gaq-jobs-web/1.png
-    alt: { pt: Lista de vagas com filtros e detalhes da vaga, en: Job list with filters and job details }
+    alt: { pt: Todas as vagas com resumo por status e detalhes da vaga, en: All jobs with a status summary and job details }
   - src: ../../assets/projects/gaq-jobs-web/2.png
-    alt: { pt: Painel de oportunidades para avaliar, en: Opportunities waiting for review }
+    alt: { pt: Vagas para avaliar com o que falta no perfil, en: Jobs to review with what the profile is missing }
   - src: ../../assets/projects/gaq-jobs-web/3.png
-    alt: { pt: Candidaturas acompanhadas com detalhes da vaga, en: Tracked applications with job details }
+    alt: { pt: Candidaturas acompanhadas por status do processo, en: Applications tracked by process status }
+  - src: ../../assets/projects/gaq-jobs-web/4.png
+    alt: { pt: Detalhes completos da vaga com acompanhamento e histórico, en: Full job details with tracking and history }
