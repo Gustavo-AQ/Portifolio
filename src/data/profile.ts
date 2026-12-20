@@ -76,8 +76,8 @@ export const experience: Experience[] = [
     location: 'São Paulo, SP',
     period: { pt: 'Out 2026 – atual', en: 'Oct 2026 – present' },
     role: {
-      pt: 'Atendimento Receptivo (contrato temporário via Luandre)',
-      en: 'Patient Reception (temporary contract via Luandre)',
+      pt: 'Assistente de Atendimento ao Cliente',
+      en: 'Customer Service Assistant',
     },
     summary: {
       pt: 'Atendimento a pacientes, agendamentos e utilização de sistemas hospitalares.',
@@ -176,7 +176,7 @@ export const education: Education[] = [
     logo: 'anhanguera',
     degree: { pt: 'Bacharelado em Engenharia da Computação', en: "Bachelor's in Computer Engineering" },
     period: { pt: 'Jan 2022 – Dezembro 2026', en: 'Jan 2022 – December 2026' },
-    /** note: { pt: '10º semestre', en: '10th semester' }, */
+    note: { pt: 'Concluído', en: 'Completed' },
     courses: {
       pt: ['Banco de Dados Distribuídos', 'Computação em Nuvem', 'Fundamentos de Algoritmos', 'Hardware e IoT', 'Segurança da Informação'],
       en: ['Distributed Databases', 'Cloud Computing', 'Algorithm Fundamentals', 'Hardware & IoT', 'Information Security'],
@@ -258,8 +258,8 @@ export const skillGroups: { title: L; tiers: Partial<Record<Tier, Skill[]>> }[] 
         { name: { pt: 'JSON Schema (saídas estruturadas)', en: 'JSON Schema (structured outputs)' } },
         { name: { pt: 'Assistentes e fluxos de IA', en: 'AI assistants and workflows' } },
       ],
-      int: [{ name: 'LLMs' }, { name: 'LangChain' }],
-      bas: [{ name: 'MCP' }, { name: { pt: 'A2A (conceitual)', en: 'A2A (conceptual)' } }, { name: { pt: 'RAG (teórico)', en: 'RAG (theoretical)' } }],
+      int: [{ name: 'LLMs' }, { name: 'LangChain' }, { name: 'MCP' }],
+      bas: [{ name: { pt: 'A2A (conceitual)', en: 'A2A (conceptual)' } }, { name: { pt: 'RAG (teórico)', en: 'RAG (theoretical)' } }],
     },
   },
   {
@@ -300,6 +300,7 @@ export const skillGroups: { title: L; tiers: Partial<Record<Tier, Skill[]>> }[] 
       int: [
         { name: 'Docker', icon: 'docker' },
         { name: 'Nginx', icon: 'nginx' },
+        { name: 'Cloudflare' },
         { name: 'Systemd' },
         { name: { pt: 'Redes e firewall', en: 'Networking and firewall' } },
         { name: 'Azure', icon: 'azure' },
@@ -331,7 +332,7 @@ export const methods = ['Scrum / Kanban', 'Notion', 'Trello', 'n8n', 'Make'];
 
 export const spokenLanguages: { name: L; level: L }[] = [
   { name: { pt: 'Português', en: 'Portuguese' }, level: { pt: 'Nativo', en: 'Native' } },
-  { name: { pt: 'Inglês', en: 'English' }, level: { pt: 'Intermediário-avançado', en: 'Upper intermediate' } },
+  { name: { pt: 'Inglês', en: 'English' }, level: { pt: 'Intermediário', en: 'Intermediate' } },
   { name: { pt: 'Espanhol', en: 'Spanish' }, level: { pt: 'Básico', en: 'Basic' } },
   { name: { pt: 'Francês', en: 'French' }, level: { pt: 'Básico', en: 'Basic' } },
 ];

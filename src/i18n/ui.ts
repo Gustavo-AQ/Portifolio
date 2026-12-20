@@ -10,7 +10,7 @@ export const ui = {
   pt: {
     'meta.title': 'Gustavo Quinup | Desenvolvedor Python, IA Generativa e Agentes',
     'meta.description':
-      'Portfólio de Gustavo Quinup, Desenvolvedor Python e estudante de Engenharia da Computação focado em IA generativa, agentes, integrações e automações.',
+      'Portfólio de Gustavo Quinup, Desenvolvedor Python formado em Engenharia da Computação, focado em IA generativa, agentes, integrações e automações.',
     'skip': 'Pular para o conteúdo',
     'nav.about': 'Sobre',
     'nav.projects': 'Projetos',
@@ -130,7 +130,7 @@ export const ui = {
   en: {
     'meta.title': 'Gustavo Quinup | Python Developer, Generative AI & Agents',
     'meta.description':
-      'Portfolio of Gustavo Quinup, Python Developer and Computer Engineering student focused on generative AI, agents, integrations and automation.',
+      'Portfolio of Gustavo Quinup, Python Developer and Computer Engineering graduate focused on generative AI, agents, integrations and automation.',
     'skip': 'Skip to content',
     'nav.about': 'About',
     'nav.projects': 'Projects',
