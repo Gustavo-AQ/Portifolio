@@ -116,7 +116,7 @@ export async function buildLlmsTxt(): Promise<string> {
   return [
     `# ${site.name}`,
     '',
-    `> Python Developer and Computer Engineering student from São Paulo, Brazil, focused on generative AI, agents, integrations and automation. Portfolio available in Portuguese and English.`,
+    `> Python Developer and Computer Engineering graduate from São Paulo, Brazil, focused on generative AI, agents, integrations and automation. Portfolio available in Portuguese and English.`,
     '',
     'This site is a personal portfolio. The files below contain the full content in Markdown, generated from the same data as the website.',
     '',
